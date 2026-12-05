@@ -202,18 +202,18 @@ in
     fallback = true;
   };
 
-  # ==================== VMware 共享文件夹(虚拟机上可以打开) ====================
-  fileSystems."/mnt/hgfs" = {
-    device = ".host:/";
-    fsType = "fuse./run/current-system/sw/bin/vmhgfs-fuse";
-    options = [
-      "allow_other"
-      "auto_unmount"
-      "uid=wuantk"     # home名称
-      "gid=100"
-      "nofail"
-    ];
-  };
+  # ==================== VMware 共享文件夹(虚拟机上可以把下面的注释给取消掉) ====================
+ # fileSystems."/mnt/hgfs" = {
+  #  device = ".host:/";
+  #  fsType = "fuse./run/current-system/sw/bin/vmhgfs-fuse";
+  #  options = [
+ #     "allow_other"
+  #    "auto_unmount"
+ #     "uid=wuantk"     # home名称
+  #    "gid=100"
+ #     "nofail"
+ #   ];
+#  };
 
   virtualisation.vmware.guest.enable = true; # 提供 vmtoolsd + vmhgfs-fuse
 

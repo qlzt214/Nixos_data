@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "configurations": [
+    {
+      "id": "auto_c56fadcf",
+      "name": "",
+      "outputs": {
+        "Virtual-1": {
+          "mode": "2560x1600@59.987",
+          "position": {
+            "x": 0,
+            "y": 0
+          },
+          "scale": 1,
+          "transform": "Normal",
+          "vrr": false,
+          "disabled": false,
+          "niri": {}
+        }
+      }
+    }
+  ]
+}

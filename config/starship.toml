@@ -1,0 +1,40 @@
+add_newline = false
+
+format = """\
+[\ue0b6](fg:#f7c948)\
+$os$username\
+[\ue0b0](fg:#f7c948 bg:#ffe6b3)\
+[\ue0b0](fg:#ffe6b3 bg:#ff8a00)\
+[\ue0b0](fg:#ff8a00 bg:#1f1f1f)\
+$directory\
+[\ue0b0](fg:#1f1f1f bg:#2b2b2b)\
+$time\
+[\ue0b4](fg:#2b2b2b)\
+\n$character"""
+
+[os]
+disabled = false
+format = "[ $symbol](bg:#f7c948 fg:#1c1c1c)"
+
+[os.symbols]
+Arch = " "      # \uf303 nf-linux-archlinux
+NixOS = " "     # \uf17c nf-fa-linux（tux）兜底，够漂亮且一定有字形
+Linux = " "
+
+[username]
+show_always = true
+format = "[ $user ](bg:#f7c948 fg:#1c1c1c bold)"
+
+[directory]
+format = "[ $path ](bg:#1f1f1f fg:#d8d8d8)"
+truncation_length = 3
+truncate_to_repo = false
+
+[time]
+disabled = false
+format = "[ \uf017 $time ](bg:#2b2b2b fg:#eeeeee)"
+time_format = "%H:%M"
+
+[character]
+success_symbol = "[❯](bold #f7c948)"
+error_symbol = "[❯](bold #ff5f5f)"

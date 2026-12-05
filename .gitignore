@@ -1,0 +1,70 @@
+# ===========================================================================
+# 只保留「桌面美化 + 系统配置」。下面这些都不进仓库。
+# 仓库根 = E:\项目\项目\NixOS配置
+# ===========================================================================
+
+# --- 浏览器 profile：含 Cookie、登录态、密码库、历史、扩展数据 ---------------
+config/microsoft-edge/
+config/mozilla/
+config/epiphany/
+config/google-chrome/
+config/chromium/
+config/BraveSoftware/
+config/vivaldi/
+config/opera/
+
+# --- 账号 / 邮件 / 凭据：GOA 里有 OAuth token，最敏感 -----------------------
+config/goa-1.0/
+config/evolution/
+config/ssh/
+*.pem
+*.key
+id_rsa*
+id_ed25519*
+*.kdbx
+sops/
+
+# --- 运行时状态 / 缓存（会自动重建，且跟机器绑定）--------------------------
+config/fcitx5/conf/cached_layouts
+config/fcitx/
+config/pulse/
+config/procps/
+config/ibus/
+config/dconf/user.bak*
+
+# --- 备份文件（niri / kitty 的旧版，留着只会搞混哪份有效）------------------
+*.backup
+*.backup.*
+*.bak
+*.bak.*
+*~
+*.orig
+*.rej
+*.swp
+
+# --- 桌面状态标记：带了会让 DMS 以为已经首启过，amber 主题不再重新应用 ------
+config/DankMaterialShell/.firstlaunch
+config/DankMaterialShell/.changelog-*
+config/.gsd-keyboard.settings-ported
+config/gnome-initial-setup-done
+
+# --- 与美化无关的杂项 ------------------------------------------------------
+config/rygel.conf
+config/config.jsonc
+config/user-dirs.dirs
+config/user-dirs.locale
+config/monitors.xml
+config/nautilus/
+config/autostart/
+config/fish/conf.d/
+config/fish/completions/
+
+# --- 编辑器 / 系统垃圾 -----------------------------------------------------
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+desktop.ini
+result
+result-*
+config/fish/fish_variables

@@ -1,0 +1,30 @@
+{
+  "logo": {
+    "type": "kitty",
+    "source": "/home/wuantk/Pictures/logo.png",
+    "width": 38,
+    "height": 20
+  },
+  "display": { "separator": "  " },
+  "modules": [
+    "title",
+    { "type": "os", "key": "OS" },
+    { "type": "kernel", "key": "KER" },
+    { "type": "packages", "key": "PAK" },
+    { "type": "uptime", "key": "AGE" },
+    { "type": "users", "key": "USR" },
+    "break",
+    { "type": "wm", "key": "WM" },
+    { "type": "shell", "key": "SHE" },
+    { "type": "terminal", "key": "TER" },
+    { "type": "terminalfont", "key": "TFO" },
+    "break",
+    { "type": "host", "key": "PC" },
+    { "type": "cpu", "key": "CPU" },
+    { "type": "memory", "key": "MEM" },
+    { "type": "swap", "key": "SWP" },
+    { "type": "gpu", "key": "GPU" },
+    { "type": "monitor", "key": "MON" },
+    { "type": "disk", "key": "DIS" }
+  ]
+}

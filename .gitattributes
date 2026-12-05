@@ -1,0 +1,15 @@
+# 仓库里的文本一律 LF（NixOS 侧才不会被 CRLF 搞坏）
+* text=auto eol=lf
+
+*.sh   text eol=lf
+*.kdl  text eol=lf
+*.nix  text eol=lf
+*.conf text eol=lf
+*.fish text eol=lf
+*.toml text eol=lf
+
+config/dconf/user binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.webp binary

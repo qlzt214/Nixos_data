@@ -10,7 +10,7 @@
 ## 使用
 - **git clone https://github.com/qlzt214/NixOS_data**
 ### 系统配置
-先装好**flake**后把**/etc/nixos/**下的configuration.nix和flake.nix替换为仓库的OS_config下的这两个配置文件，
+先装好**flake**后把 **/etc/nixos/** 下的configuration.nix和flake.nix替换为仓库的OS_config下的这两个配置文件，
 然后构建 : sudo nixos-rebuild switch --flake /etc/nixos#cook
  
 ### 样式配置

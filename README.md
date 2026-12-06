@@ -14,7 +14,6 @@
 然后构建 : sudo nixos-rebuild switch --flake /etc/nixos#cook
  
 ### 样式配置
-- **mv config .config**
 - **cp -a .config ~/**
 
 ## 效果
